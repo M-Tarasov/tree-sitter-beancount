@@ -252,3 +252,24 @@ balance with non-standard account
     (amount_tolerance
       (number)
       (currency))))
+
+========================
+account names cyrillic
+========================
+
+2023-01-01 open Счета:Банк:Кредит
+2023-01-01 open Расходы:Кафе:Испания
+2023-01-01 open Доходы:Работа:Зарплата
+
+---
+
+(file
+  (open
+    (date)
+    (account))
+  (open
+    (date)
+    (account))
+  (open
+    (date)
+    (account)))
